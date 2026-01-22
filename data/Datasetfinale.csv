@@ -1,0 +1,1178 @@
+mof_name,temperature_K,pressure_bar,time_s,product,solvent,metal,ligand,surface_area,pore_volume,co_catalyst,fe_num,performance
+AUBM-4,275.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ru",NaN,high
+AUBM-4,285.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ru",NaN,high
+BC-1,NaN,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,NaN,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,NaN,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,206.15,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,264.15,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,265.15,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,269.15,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,272.15,NaN,7200.0,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,272.15,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,273.15,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,275.15,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,276.15,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,277.15,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,281.15,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BC-1,348.15,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+BIF-122,NaN,NaN,3600.0,"CO, CO2",NaN,Zn,IMIDAZOLATE,3000.0,NaN,Co,NaN,high
+BIF-20,NaN,NaN,NaN,"CH4, CO, CO2, formate",NaN,Zn,IMIDAZOLATE,3000.0,NaN,"Co, Ni",NaN,high
+BIF-20,275.15,NaN,10800.0,"CH4, CO, CO2, formate",NaN,Zn,IMIDAZOLATE,3000.0,NaN,"Co, Ni",NaN,high
+BIF-20,693.15,NaN,NaN,"CH4, CO, CO2, formate",NaN,Zn,IMIDAZOLATE,3000.0,NaN,"Co, Ni",NaN,high
+BIF-20,NaN,NaN,NaN,CO,NaN,Zn,IMIDAZOLATE,NaN,NaN,Co,NaN,high
+BIF-29,276.15,NaN,21600.0,"CO, formate, methanol",methanol,Zn,IMIDAZOLATE,NaN,NaN,"Co, Ru",82.6,high
+BMOF-1,298.0,1.0,2.0,CO,NaN,Zn,BDC,NaN,NaN,Co,79.0,high
+BX-0048,NaN,NaN,48.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+CAU-17,275.15,NaN,7200.0,"CH4, CO, CO2",DMF,Al,BDC,3000.0,NaN,"Ag, Co",NaN,high
+CAU-17,276.15,NaN,2.0,"CH4, CO, CO2",DMF,Al,BDC,3000.0,NaN,"Ag, Co",5.0,high
+CAU-17,NaN,NaN,NaN,CO,NaN,Al,BDC,NaN,NaN,Co,NaN,high
+CEX-2021,NaN,NaN,NaN,CO2,NaN,NaN,NaN,3000.0,NaN,NaN,NaN,high
+COF-1,NaN,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,moderate
+COF-1,272.15,NaN,1.0,"CO, methanol","DMF, methanol",NaN,ORGANIC,NaN,NaN,"Co, Ir, Ru",90.0,moderate
+COF-1,272.15,NaN,3600.0,"CO, methanol","DMF, methanol",NaN,ORGANIC,NaN,NaN,"Co, Ir, Ru",75.0,moderate
+COF-1,275.15,NaN,2.0,"CO, methanol","DMF, methanol",NaN,ORGANIC,NaN,NaN,"Co, Ir, Ru",0.006,high
+COF-1,275.15,NaN,2.0,"CO, methanol","DMF, methanol",NaN,ORGANIC,NaN,NaN,"Co, Ir, Ru",67.0,high
+COF-1,286.15,NaN,18000.0,"CO, methanol","DMF, methanol",NaN,ORGANIC,NaN,NaN,"Co, Ir, Ru",NaN,moderate
+COF-1,298.0,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,moderate
+COF-1,308.15,NaN,86400.0,"CO, methanol","DMF, methanol",NaN,ORGANIC,NaN,NaN,"Co, Ir, Ru",NaN,moderate
+COF-1,315.15,NaN,1.0,"CO, methanol","DMF, methanol",NaN,ORGANIC,NaN,NaN,"Co, Ir, Ru",NaN,moderate
+COF-1,323.15,NaN,7200.0,"CO, methanol","DMF, methanol",NaN,ORGANIC,NaN,NaN,"Co, Ir, Ru",NaN,moderate
+COF-1,373.15,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,moderate
+COF-1,374.15,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,moderate
+COF-1,NaN,NaN,14400.0,"CO, methanol","DMF, methanol",NaN,ORGANIC,NaN,NaN,"Co, Ir, Ru",NaN,moderate
+COF-2,NaN,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,moderate
+COF-2,272.15,NaN,2.0,CO,NaN,NaN,ORGANIC,NaN,NaN,"Co, Ru",0.006,moderate
+COF-2,272.15,NaN,3600.0,CO,NaN,NaN,ORGANIC,NaN,NaN,"Co, Ru",67.0,moderate
+COF-2,275.15,NaN,3600.0,CO,NaN,NaN,ORGANIC,NaN,NaN,"Co, Ru",66.0,moderate
+COF-2,286.15,NaN,14400.0,CO,NaN,NaN,ORGANIC,NaN,NaN,"Co, Ru",75.0,moderate
+COF-2,298.0,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,moderate
+COF-2,298.15,NaN,22392.0,CO,NaN,NaN,ORGANIC,NaN,NaN,"Co, Ru",NaN,moderate
+COF-2,308.15,NaN,2.0,CO,NaN,NaN,ORGANIC,NaN,NaN,"Co, Ru",NaN,moderate
+COF-2,308.15,NaN,21600.0,CO,NaN,NaN,ORGANIC,NaN,NaN,"Co, Ru",NaN,moderate
+COF-2,373.15,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,moderate
+COF-2,374.15,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,moderate
+COF-2,393.15,NaN,17568.0,CO,NaN,NaN,ORGANIC,NaN,NaN,"Co, Ru",NaN,moderate
+COF-3,NaN,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,high
+COF-3,298.0,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,high
+COF-3,373.15,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,high
+COF-3,374.15,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,high
+COF-316,275.15,5.0,NaN,CO,water,NaN,ORGANIC,NaN,NaN,"Co, Pt",NaN,high
+COF-318,275.15,5.0,3600.0,"CH4, CO","H2O, water",NaN,ORGANIC,NaN,NaN,"Co, Ni, Pt, Ru",96.6,high
+COF-318,276.15,NaN,3600.0,"CH4, CO","H2O, water",NaN,ORGANIC,NaN,NaN,"Co, Ni, Pt, Ru",NaN,high
+COF-318,277.15,NaN,2.0,"CH4, CO","H2O, water",NaN,ORGANIC,NaN,NaN,"Co, Ni, Pt, Ru",NaN,high
+COF-367,301.15,NaN,NaN,CO,NaN,NaN,ORGANIC,NaN,NaN,"Co, Ir",NaN,high
+COF-367,NaN,NaN,NaN,NaN,NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,high
+COF-367,NaN,NaN,NaN,CO,NaN,NaN,ORGANIC,NaN,NaN,Co,NaN,high
+COF-4,NaN,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,high
+COF-4,298.0,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,high
+COF-4,373.15,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,high
+COF-4,374.15,NaN,NaN,"CH4, CO2",NaN,NaN,ORGANIC,NaN,NaN,NaN,NaN,high
+COFF-367,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ir",NaN,high
+CPO-27,NaN,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ni",NaN,high
+CPO-27,275.15,NaN,10800.0,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ni",NaN,high
+CPO-27,693.15,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ni",NaN,high
+CTGU-5,286.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+CTGU-6,286.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+CUK-1,NaN,NaN,NaN,"CH4, CO2",NaN,NaN,NaN,NaN,NaN,"Ni, Ru",NaN,high
+DZU-6,267.15,NaN,NaN,"CO, CO2",NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+DZU-6,275.15,NaN,2.0,"CO, CO2",NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+DZU-6,NaN,NaN,NaN,"CO, CO2",NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+FJU-82,275.15,NaN,12.0,CO,water,NaN,NaN,NaN,NaN,Co,NaN,high
+FJU-82,860.15,NaN,NaN,CO,water,NaN,NaN,NaN,NaN,Co,NaN,high
+FJU-82,NaN,NaN,NaN,CO,water,NaN,NaN,NaN,NaN,Co,NaN,high
+FSWZ-8,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+GC-2010,281.15,NaN,3600.0,"CO, methanol","DMF, methanol",NaN,NaN,NaN,NaN,Co,NaN,high
+GC-2010,333.15,NaN,7200.0,"CO, methanol","DMF, methanol",NaN,NaN,NaN,NaN,Co,NaN,high
+GC-2010,403.15,NaN,86400.0,"CO, methanol","DMF, methanol",NaN,NaN,NaN,NaN,Co,NaN,high
+GC-2010,423.15,NaN,2400.0,"CO, methanol","DMF, methanol",NaN,NaN,NaN,NaN,Co,NaN,high
+GDO-40,233.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+HKUST-1,NaN,NaN,NaN,"CH4, CO2",NaN,Cu,BTC,NaN,NaN,NaN,NaN,moderate
+HKUST-1,268.15,NaN,1500.0,"CO, ethanol","DMF, ethanol, water",Cu,BTC,NaN,NaN,"Ag, Co, Ni",NaN,moderate
+HKUST-1,272.15,NaN,1.0,CO,NaN,Cu,BTC,NaN,NaN,Co,NaN,moderate
+HKUST-1,272.15,NaN,14400.0,NaN,NaN,Cu,BTC,NaN,NaN,"Ag, Ru",NaN,moderate
+HKUST-1,272.15,NaN,NaN,NaN,NaN,Cu,BTC,NaN,NaN,"Ag, Ru",NaN,moderate
+HKUST-1,274.15,NaN,14400.0,NaN,NaN,Cu,BTC,NaN,NaN,"Ag, Ru",NaN,moderate
+HKUST-1,274.15,NaN,NaN,CO,water,Cu,BTC,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+HKUST-1,275.15,NaN,3.0,CO,water,Cu,BTC,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+HKUST-1,275.15,NaN,7200.0,"CH4, CO, CO2",DMF,Cu,BTC,3000.0,NaN,"Ag, Co",NaN,moderate
+HKUST-1,275.15,NaN,NaN,CO,water,Cu,BTC,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+HKUST-1,276.15,NaN,1.0,NaN,NaN,Cu,BTC,NaN,NaN,"Ag, Ru",NaN,moderate
+HKUST-1,276.15,NaN,2.0,"CH4, CO, CO2",DMF,Cu,BTC,3000.0,NaN,"Ag, Co",5.0,moderate
+HKUST-1,276.15,NaN,NaN,CO,water,Cu,BTC,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+HKUST-1,277.15,NaN,7200.0,CO,NaN,Cu,BTC,NaN,NaN,Co,15.9,moderate
+HKUST-1,277.15,NaN,NaN,CO,water,Cu,BTC,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+HKUST-1,298.0,NaN,1.0,"CH4, CO2",NaN,Cu,BTC,NaN,NaN,NaN,NaN,moderate
+HKUST-1,314.15,NaN,1.0,"CO, ethanol","DMF, ethanol, water",Cu,BTC,NaN,NaN,"Ag, Co, Ni",10.0,moderate
+HKUST-1,324.15,NaN,NaN,"CO, ethanol","DMF, ethanol, water",Cu,BTC,NaN,NaN,"Ag, Co, Ni",NaN,moderate
+HKUST-1,345.15,NaN,10800.0,CO,water,Cu,BTC,NaN,NaN,"Co, Ni, Pt",2.45,moderate
+HKUST-1,353.15,NaN,14400.0,CO,water,Cu,BTC,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+HKUST-1,355.15,NaN,NaN,CO,water,Cu,BTC,NaN,NaN,"Co, Ni, Pt",4.3,low
+HKUST-1,367.15,NaN,NaN,CO,water,Cu,BTC,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+HKUST-1,373.15,NaN,NaN,"CH4, CO2",NaN,Cu,BTC,NaN,NaN,NaN,NaN,moderate
+HKUST-1,374.15,NaN,NaN,"CH4, CO2",NaN,Cu,BTC,NaN,NaN,NaN,NaN,moderate
+HKUST-1,384.15,NaN,NaN,CO,water,Cu,BTC,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+HKUST-1,NaN,NaN,480.0,"CO, ethanol","DMF, ethanol, water",Cu,BTC,NaN,NaN,"Ag, Co, Ni",NaN,moderate
+HKUST-1,NaN,NaN,1.0,NaN,NaN,Cu,BTC,NaN,NaN,NaN,61.9,moderate
+HKUST-1,NaN,NaN,9000.0,CO,NaN,Cu,BTC,NaN,NaN,Co,NaN,moderate
+HKUST-1,NaN,NaN,18000.0,"CO, ethanol, methanol","ethanol, methanol",Cu,BTC,NaN,NaN,"Ag, Co, Ru",NaN,moderate
+HKUST-1,NaN,NaN,NaN,CO,NaN,Cu,BTC,NaN,NaN,"Co, Pt",NaN,moderate
+HKUST-1,NaN,NaN,NaN,NaN,NaN,Cu,BTC,NaN,NaN,Ru,NaN,moderate
+HNUST-9,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ru",NaN,high
+HUST-200,NaN,NaN,7200.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+IF-67,206.15,NaN,21600.0,"CH4, CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+IF-67,274.15,NaN,4.0,"CH4, CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+IF-67,275.15,NaN,1.0,"CH4, CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+IF-67,276.15,NaN,7.0,"CH4, CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+IF-67,276.15,NaN,1800.0,"CH4, CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+IF-67,277.15,NaN,7200.0,"CH4, CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+IF-67,371.15,NaN,2.0,"CH4, CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+IF-9,274.15,NaN,9.0,"CH4, CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ni, Ru",NaN,high
+IF-9,277.15,NaN,2.0,"CH4, CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ni, Ru",NaN,high
+IF-9,NaN,NaN,21600.0,"CH4, CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ni, Ru",NaN,high
+IR-4700,274.15,NaN,4700.0,NaN,NaN,NaN,NaN,NaN,NaN,Ir,NaN,high
+IRMOF-1,NaN,NaN,1.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+IRMOF-1,NaN,NaN,4.0,NaN,NaN,NaN,NaN,560.0,NaN,NaN,NaN,moderate
+IRMOF-1,NaN,NaN,3600.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+IRMOF-11,NaN,NaN,4.0,NaN,NaN,NaN,NaN,560.0,NaN,NaN,NaN,high
+IRMOF-13,NaN,NaN,4.0,NaN,NaN,NaN,NaN,560.0,NaN,NaN,NaN,moderate
+IRMOF-14,NaN,NaN,60.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+IRMOF-3,NaN,NaN,60.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+IRMOF-74,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+IRMOF-9,NaN,NaN,60.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+IST-500,NaN,NaN,1800.0,NaN,NaN,NaN,NaN,1000.0,0.56,NaN,NaN,high
+JMS-1,274.15,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ir, Ni, Pd, Pt, Ru",NaN,high
+JMS-1,275.15,1.01325,4.0,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ir, Ni, Pd, Pt, Ru",NaN,high
+JMS-1,276.15,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ir, Ni, Pd, Pt, Ru",NaN,high
+JMS-1,285.65,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ir, Ni, Pd, Pt, Ru",NaN,high
+JMS-1,292.75,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ir, Ni, Pd, Pt, Ru",NaN,high
+JMS-1,312.25,NaN,3600.0,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ir, Ni, Pd, Pt, Ru",NaN,high
+JMS-1,318.15,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ir, Ni, Pd, Pt, Ru",NaN,high
+JMS-1,343.15,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ir, Ni, Pd, Pt, Ru",NaN,high
+JMS-1,344.15,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ir, Ni, Pd, Pt, Ru",NaN,high
+JMS-1,353.15,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ir, Ni, Pd, Pt, Ru",NaN,high
+JMS-1,371.15,NaN,2.0,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ir, Ni, Pd, Pt, Ru",NaN,high
+MCF-55,275.15,NaN,36000.0,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Ag, Co, Ni",NaN,high
+MIL-100,NaN,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pt",NaN,high
+MIL-100,273.15,NaN,5.0,NaN,H2O,Cr,BDC,NaN,NaN,Pd,NaN,high
+MIL-100,275.15,NaN,10800.0,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pt",NaN,high
+MIL-100,276.15,NaN,86400.0,NaN,H2O,Cr,BDC,NaN,NaN,Pd,NaN,high
+MIL-100,277.15,NaN,NaN,NaN,H2O,Cr,BDC,NaN,NaN,Pd,NaN,high
+MIL-100,278.15,NaN,3600.0,NaN,H2O,Cr,BDC,NaN,NaN,Pd,NaN,high
+MIL-100,693.15,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pt",NaN,high
+MIL-100,NaN,NaN,2.0,NaN,NaN,Cr,BDC,NaN,NaN,NaN,NaN,high
+MIL-100,NaN,NaN,NaN,NaN,NaN,Cr,BDC,1000.0,0.56,NaN,NaN,high
+MIL-101,NaN,NaN,3600.0,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",97.7,high
+MIL-101,NaN,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",85.8,high
+MIL-101,NaN,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-101,NaN,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,NaN,NaN,21600.0,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,NaN,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-101,NaN,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-101,NaN,NaN,7200.0,"CH4, CO, CO2","DMF, H2O",Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,NaN,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-101,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,206.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,206.15,NaN,NaN,"CO, CO2",NaN,Cr,BDC,NaN,NaN,"Co, Ru",NaN,high
+MIL-101,262.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,265.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MIL-101,272.76,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,273.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-101,274.15,NaN,2.0,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,274.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MIL-101,275.15,1.01325,7200.0,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",94.6,high
+MIL-101,275.15,NaN,2.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ni, Ru",NaN,high
+MIL-101,275.15,NaN,2.0,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-101,275.15,NaN,3.0,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",42.0,moderate
+MIL-101,275.15,NaN,2014.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ni, Ru",NaN,high
+MIL-101,275.15,NaN,7200.0,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,275.15,NaN,64800.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ni, Ru",NaN,high
+MIL-101,275.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,275.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MIL-101,276.15,NaN,4.0,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,276.15,NaN,101.0,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,276.15,NaN,2023.170088,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-101,276.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,276.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MIL-101,277.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MIL-101,279.15,NaN,2.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ni, Ru",NaN,high
+MIL-101,279.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,281.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MIL-101,282.15,NaN,10800.0,"CO, CO2",NaN,Cr,BDC,NaN,NaN,"Co, Ru",NaN,high
+MIL-101,283.1826,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-101,285.65,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,292.75,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,298.0,NaN,3600.0,"CH4, CO, CO2","DMF, H2O",Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,312.25,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,318.15,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,335.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-101,343.15,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,344.15,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,345.15,NaN,10800.0,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni, Pt",36.71,high
+MIL-101,353.15,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,353.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MIL-101,355.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni, Pt",4.3,moderate
+MIL-101,367.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MIL-101,371.15,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,373.15,NaN,21600.0,"CH4, CO, CO2","DMF, H2O",Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,374.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,382.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MIL-101,385.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MIL-101,386.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MIL-101,502.15,NaN,10800.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ni, Ru",NaN,high
+MIL-101,693.15,NaN,10800.0,"CH4, CO, CO2, formate, methanol",methanol,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",11.3,high
+MIL-101,860.15,NaN,NaN,CO,water,Cr,BDC,NaN,NaN,"Co, Ni, Ru",NaN,high
+MIL-101,NaN,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-101,NaN,NaN,4.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ni, Ru",NaN,high
+MIL-101,NaN,NaN,NaN,CO,NaN,Cr,BDC,20.0,0.58,Co,NaN,high
+MIL-101,NaN,NaN,NaN,NaN,NaN,Cr,BDC,NaN,NaN,NaN,NaN,high
+MIL-120,298.0,0.1,NaN,NaN,NaN,Cr,BDC,NaN,NaN,NaN,NaN,high
+MIL-125,NaN,NaN,7200.0,"CH4, CO, CO2, formate",NaN,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",1.0,high
+MIL-125,NaN,NaN,NaN,"CH4, CO, CO2, formate",NaN,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",NaN,high
+MIL-125,NaN,NaN,54000.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ir",NaN,high
+MIL-125,NaN,NaN,3600.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ir",NaN,high
+MIL-125,NaN,NaN,NaN,"CH4, CO, CO2, formate",NaN,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",NaN,high
+MIL-125,NaN,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni",NaN,high
+MIL-125,NaN,NaN,NaN,"CH4, CO, CO2",DMF,Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-125,NaN,NaN,2.0,"CH4, CO, CO2, formate",NaN,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",NaN,high
+MIL-125,NaN,NaN,NaN,"CH4, CO, CO2",DMF,Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-125,200.0,NaN,60.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ir",NaN,high
+MIL-125,205.15,NaN,3600.0,"CH4, CO, CO2, formate",NaN,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",2.0,moderate
+MIL-125,206.15,NaN,NaN,"CH4, CO, CO2",DMF,Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-125,262.15,NaN,NaN,"CH4, CO, CO2",DMF,Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-125,272.15,NaN,2.0,"CO, methanol","H2O, methanol, water",Cr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pd, Pt",NaN,high
+MIL-125,272.76,NaN,21600.0,"CH4, CO, CO2",DMF,Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-125,273.9,NaN,2.0,"CO, methanol","H2O, methanol, water",Cr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pd, Pt",NaN,high
+MIL-125,274.15,NaN,10800.0,"CO, methanol","H2O, methanol, water",Cr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pd, Pt",NaN,high
+MIL-125,275.15,2.0,2.0,"CO, formate, methanol","methanol, water",Cr,BDC,NaN,NaN,"Co, Ni, Ru",1.8,low
+MIL-125,275.15,NaN,3600.0,"CH4, CO, CO2",DMF,Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-125,275.15,NaN,3600.0,"CO, formate, methanol","methanol, water",Cr,BDC,NaN,NaN,"Co, Ni, Ru",NaN,high
+MIL-125,275.15,NaN,7200.0,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni",NaN,high
+MIL-125,275.15,NaN,7200.0,"CO, methanol","H2O, methanol, water",Cr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pd, Pt",NaN,high
+MIL-125,275.15,NaN,10800.0,"CH4, CO, CO2, formate",NaN,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",NaN,high
+MIL-125,275.15,NaN,NaN,"CO, formate, methanol","methanol, water",Cr,BDC,NaN,NaN,"Co, Ni, Ru",NaN,high
+MIL-125,275.15,NaN,NaN,NaN,NaN,Cr,BDC,NaN,NaN,NaN,NaN,high
+MIL-125,276.15,NaN,7200.0,"CH4, CO, CO2",DMF,Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-125,277.15,NaN,7200.0,"CO, methanol","H2O, methanol, water",Cr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pd, Pt",NaN,high
+MIL-125,277.15,NaN,NaN,"CH4, CO, CO2, formate",NaN,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",NaN,high
+MIL-125,278.15,NaN,43200.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ir",NaN,high
+MIL-125,279.15,NaN,NaN,"CH4, CO, CO2",DMF,Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-125,286.15,NaN,21600.0,NaN,NaN,Cr,BDC,NaN,NaN,Ru,NaN,high
+MIL-125,296.15,NaN,3600.0,"CO, methanol","H2O, methanol, water",Cr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pd, Pt",NaN,high
+MIL-125,300.0,NaN,4.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ir",NaN,high
+MIL-125,313.15,NaN,NaN,CO,water,Cr,BDC,NaN,NaN,"Co, Ir",NaN,high
+MIL-125,353.15,NaN,700.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ir",NaN,high
+MIL-125,393.15,NaN,3600.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ir",NaN,high
+MIL-125,403.15,NaN,1800.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ir",99.9999,high
+MIL-125,433.15,NaN,1.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ir",NaN,high
+MIL-125,473.15,NaN,86400.0,CO,water,Cr,BDC,NaN,NaN,"Co, Ir",NaN,high
+MIL-125,693.15,NaN,NaN,"CH4, CO, CO2, formate",NaN,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",NaN,high
+MIL-125,860.15,NaN,2.0,"CO, formate, methanol","methanol, water",Cr,BDC,NaN,NaN,"Co, Ni, Ru",NaN,high
+MIL-125,NaN,NaN,NaN,"CO, formate, methanol","methanol, water",Cr,BDC,NaN,NaN,"Co, Ni, Ru",NaN,high
+MIL-125,NaN,NaN,21600.0,"CO, formate, methanol","methanol, water",Cr,BDC,NaN,NaN,"Co, Ni, Ru",NaN,high
+MIL-125,NaN,NaN,NaN,NaN,NaN,Cr,BDC,NaN,NaN,NaN,NaN,high
+MIL-140,NaN,NaN,NaN,NaN,NaN,Cr,BDC,1000.0,0.56,NaN,NaN,high
+MIL-47,NaN,NaN,1.0,NaN,NaN,Cr,BDC,NaN,NaN,NaN,NaN,moderate
+MIL-53,NaN,NaN,NaN,CO2,NaN,Cr,BDC,NaN,NaN,NaN,NaN,high
+MIL-53,274.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ir, Ni, Pt",NaN,high
+MIL-53,275.15,NaN,2.0,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-53,275.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ir, Ni, Pt",NaN,high
+MIL-53,275.15,NaN,NaN,"CO, CO2, formate",NaN,Cr,BDC,3000.0,NaN,"Ag, Co",94.6,moderate
+MIL-53,276.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ir, Ni, Pt",NaN,high
+MIL-53,276.15,NaN,NaN,CO2,NaN,Cr,BDC,NaN,NaN,NaN,NaN,high
+MIL-53,277.15,NaN,14400.0,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-53,277.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ir, Ni, Pt",NaN,high
+MIL-53,281.15,NaN,7200.0,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-53,298.0,NaN,NaN,NaN,NaN,Cr,BDC,NaN,NaN,NaN,NaN,high
+MIL-53,344.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ir, Ni, Pt",NaN,high
+MIL-53,345.15,NaN,10800.0,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ir, Ni, Pt",NaN,high
+MIL-53,345.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ir, Ni, Pt",NaN,high
+MIL-53,353.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ir, Ni, Pt",NaN,high
+MIL-53,355.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ir, Ni, Pt",4.3,high
+MIL-53,367.15,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ir, Ni, Pt",NaN,high
+MIL-53,623.15,NaN,NaN,NaN,NaN,Cr,BDC,NaN,NaN,Ni,NaN,high
+MIL-53,673.15,NaN,NaN,CO2,NaN,Cr,BDC,NaN,NaN,NaN,NaN,high
+MIL-53,773.15,NaN,NaN,CO2,NaN,Cr,BDC,NaN,NaN,NaN,NaN,high
+MIL-53,773.15,NaN,NaN,NaN,NaN,Cr,BDC,NaN,NaN,Ni,NaN,high
+MIL-53,NaN,NaN,1.0,NaN,NaN,Cr,BDC,NaN,NaN,NaN,NaN,high
+MIL-53,NaN,NaN,NaN,CO2,NaN,Cr,BDC,NaN,NaN,NaN,NaN,high
+MIL-53,NaN,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,Co,40.0,moderate
+MIL-53,NaN,NaN,NaN,"CO, CO2, formate",NaN,Cr,BDC,3000.0,NaN,"Ag, Co",97.7,high
+MIL-53,NaN,NaN,NaN,NaN,NaN,Cr,BDC,460.4,0.27,NaN,NaN,high
+MIL-68,273.0,NaN,20.0,"CH4, CO",H2O,Cr,BDC,NaN,NaN,"Co, Ni",NaN,high
+MIL-68,275.15,NaN,2.0,"CH4, CO",H2O,Cr,BDC,NaN,NaN,"Co, Ni",NaN,high
+MIL-68,276.15,NaN,NaN,"CH4, CO",H2O,Cr,BDC,NaN,NaN,"Co, Ni",NaN,high
+MIL-68,NaN,NaN,86400.0,NaN,NaN,Cr,BDC,NaN,NaN,NaN,NaN,high
+MIL-78,NaN,NaN,NaN,CO,NaN,Cr,BDC,560.0,NaN,Co,NaN,high
+MILIL-1,275.15,NaN,2.0,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+MILIL-1,277.15,NaN,14400.0,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+MILIL-1,281.15,NaN,7200.0,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+MOC-16,279.15,NaN,3600.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Pd",10.0,high
+MOF-1,272.15,NaN,1.0,NaN,water,NaN,NaN,460.4,0.27,NaN,76.7,moderate
+MOF-1,272.15,NaN,3.1,NaN,water,NaN,NaN,460.4,0.27,NaN,59.9,moderate
+MOF-1,272.15,NaN,1800.0,NaN,water,NaN,NaN,460.4,0.27,NaN,95.9,moderate
+MOF-1,273.27,NaN,3600.0,NaN,water,NaN,NaN,460.4,0.27,NaN,97.7,moderate
+MOF-1,273.39,NaN,3.762000000000001,NaN,water,NaN,NaN,460.4,0.27,NaN,97.4,moderate
+MOF-1,273.42,NaN,2.0,NaN,water,NaN,NaN,460.4,0.27,NaN,94.4,moderate
+MOF-1,275.15,NaN,10800.0,"CO, formate","DMF, acetonitrile, water",NaN,NaN,NaN,NaN,"Co, Ru",NaN,moderate
+MOF-1,275.15,NaN,64800.0,"CO, formate","DMF, acetonitrile, water",NaN,NaN,NaN,NaN,"Co, Ru",NaN,moderate
+MOF-1,276.15,NaN,NaN,NaN,water,NaN,NaN,460.4,0.27,NaN,NaN,moderate
+MOF-1,278.15,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,Ni,NaN,moderate
+MOF-1,343.15,NaN,NaN,NaN,water,NaN,NaN,460.4,0.27,NaN,NaN,moderate
+MOF-1,826.15,NaN,1.0,NaN,water,NaN,NaN,460.4,0.27,NaN,98.1,moderate
+MOF-1,860.15,NaN,NaN,"CO, formate","DMF, acetonitrile, water",NaN,NaN,NaN,NaN,"Co, Ru",NaN,moderate
+MOF-1,NaN,NaN,7200.0,"CO, formate","DMF, acetonitrile, water",NaN,NaN,NaN,NaN,"Co, Ru",NaN,moderate
+MOF-101,278.15,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+MOF-11,NaN,NaN,7200.0,"CO, CO2",DMF,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-11,NaN,NaN,NaN,"CO, CO2",DMF,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-11,206.15,NaN,3600.0,"CO, CO2",DMF,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-11,262.15,NaN,1.0,"CO, CO2",DMF,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-11,262.15,NaN,21600.0,"CO, CO2",DMF,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-11,262.15,NaN,NaN,"CO, CO2",DMF,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-112,NaN,NaN,21600.0,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-177,NaN,NaN,21600.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-177,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-177,206.15,NaN,7200.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-177,262.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-177,373.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-177,374.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-177,NaN,NaN,3600.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-1992,NaN,NaN,3.0,CO,NaN,NaN,NaN,NaN,NaN,"Ag, Co",NaN,high
+MOF-1992,289.65,NaN,2.0,CO,NaN,NaN,NaN,NaN,NaN,"Ag, Co",NaN,high
+MOF-1992,293.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Ag, Co",NaN,high
+MOF-2,NaN,NaN,NaN,"CO, formate","DMF, acetonitrile",NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,high
+MOF-2,272.15,NaN,3.1,NaN,NaN,NaN,NaN,460.4,0.27,NaN,98.1,high
+MOF-2,273.27,NaN,3.762000000000001,NaN,NaN,NaN,NaN,460.4,0.27,NaN,NaN,high
+MOF-2,273.39,NaN,1.0,NaN,NaN,NaN,NaN,460.4,0.27,NaN,NaN,high
+MOF-2,273.42,NaN,2.0,NaN,NaN,NaN,NaN,460.4,0.27,NaN,NaN,high
+MOF-2,275.15,NaN,72000.0,NaN,NaN,NaN,NaN,NaN,NaN,"Ir, Ni",NaN,high
+MOF-2,275.15,NaN,NaN,"CO, formate","DMF, acetonitrile",NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,high
+MOF-2,276.15,NaN,7200.0,"CO, formate","DMF, acetonitrile",NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,high
+MOF-2,278.15,NaN,67.0,"CO, formate","DMF, acetonitrile",NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,high
+MOF-2,299.15,NaN,NaN,"CO, formate","DMF, acetonitrile",NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,high
+MOF-2,470.15,NaN,NaN,"CO, formate","DMF, acetonitrile",NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,high
+MOF-210,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-253,NaN,NaN,NaN,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,moderate
+MOF-253,275.15,NaN,39600.0,"CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ru",NaN,moderate
+MOF-253,275.15,NaN,NaN,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,moderate
+MOF-253,276.15,NaN,NaN,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,moderate
+MOF-253,278.15,NaN,67.0,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,moderate
+MOF-253,299.15,NaN,NaN,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,moderate
+MOF-253,470.15,NaN,NaN,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,moderate
+MOF-253,663.15,NaN,NaN,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,moderate
+MOF-253,NaN,NaN,NaN,NaN,NaN,NaN,NaN,20.0,0.58,Ru,NaN,moderate
+MOF-26,NaN,NaN,7200.0,"CO2, methanol",methanol,NaN,NaN,3000.0,NaN,NaN,NaN,high
+MOF-3,273.27,NaN,1.0,NaN,NaN,NaN,NaN,460.4,0.27,NaN,NaN,moderate
+MOF-3,273.39,NaN,3600.0,NaN,NaN,NaN,NaN,460.4,0.27,NaN,NaN,moderate
+MOF-3,273.42,NaN,3.762000000000001,NaN,NaN,NaN,NaN,460.4,0.27,NaN,NaN,moderate
+MOF-3,276.15,NaN,2.0,NaN,NaN,NaN,NaN,460.4,0.27,NaN,98.1,moderate
+MOF-399,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+MOF-5,NaN,NaN,2.0,"CO, CO2",water,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-5,NaN,NaN,7200.0,"CO, CO2",water,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-5,NaN,NaN,3600.0,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-5,NaN,NaN,NaN,"CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ir",NaN,high
+MOF-5,218.15,NaN,1015.0,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",25.5,high
+MOF-5,268.15,NaN,14400.0,"CO, CO2",water,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-5,268.15,NaN,18000.0,ethanol,"DMF, ethanol",NaN,NaN,NaN,NaN,NaN,NaN,high
+MOF-5,268.15,NaN,86400.0,ethanol,"DMF, ethanol",NaN,NaN,NaN,NaN,NaN,NaN,high
+MOF-5,268.15,NaN,NaN,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-5,268.15,NaN,NaN,"CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ir",NaN,high
+MOF-5,274.15,NaN,NaN,"CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ir",NaN,high
+MOF-5,275.15,NaN,7200.0,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",50.0,high
+MOF-5,275.15,NaN,7200.0,"CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ir",NaN,high
+MOF-5,275.15,NaN,NaN,"CO, CO2",water,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-5,275.15,NaN,NaN,"CO, CO2",water,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-5,275.15,NaN,NaN,"CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ir",NaN,high
+MOF-5,276.15,1.01325,2.0,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",5.0,high
+MOF-5,277.15,NaN,1.0,ethanol,"DMF, ethanol",NaN,NaN,NaN,NaN,NaN,NaN,high
+MOF-5,277.15,NaN,NaN,"CO, CO2",water,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-5,279.15,NaN,NaN,"CO, CO2",water,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-5,281.15,NaN,14400.0,"CO, CO2",water,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-5,285.65,NaN,NaN,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-5,292.75,NaN,NaN,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-5,312.25,NaN,NaN,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-5,318.15,NaN,NaN,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-5,343.15,NaN,NaN,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-5,344.15,NaN,NaN,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-5,353.15,NaN,NaN,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-5,371.15,NaN,NaN,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-5,NaN,NaN,NaN,"CO, CO2",NaN,NaN,NaN,NaN,NaN,"Co, Ir",NaN,high
+MOF-520,273.0,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-520,275.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-525,NaN,NaN,1015.0,"CH4, CO, CO2",DMF,NaN,NaN,3000.0,NaN,"Ag, Co",NaN,high
+MOF-525,NaN,NaN,NaN,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+MOF-525,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ir",NaN,high
+MOF-525,275.15,NaN,7200.0,"CH4, CO, CO2",DMF,NaN,NaN,3000.0,NaN,"Ag, Co",NaN,high
+MOF-525,275.15,NaN,7200.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ir",NaN,high
+MOF-525,275.15,NaN,7200.0,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Ag, Co, Ni",NaN,high
+MOF-525,275.15,NaN,NaN,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Ag, Co, Ni",NaN,high
+MOF-525,275.15,NaN,NaN,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+MOF-525,275.15,NaN,NaN,"CO, CO2",NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-525,276.15,NaN,2.0,"CH4, CO, CO2",DMF,NaN,NaN,3000.0,NaN,"Ag, Co",5.0,high
+MOF-525,276.15,NaN,NaN,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+MOF-525,279.15,NaN,NaN,"CO, CO2",NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-525,552.15,NaN,36000.0,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Ag, Co, Ni",NaN,high
+MOF-525,571.15,NaN,2.0,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Ag, Co, Ni",NaN,high
+MOF-525,860.15,NaN,NaN,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Ag, Co, Ni",NaN,high
+MOF-525,NaN,NaN,NaN,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Ag, Co, Ni",NaN,high
+MOF-545,NaN,NaN,3600.0,CH4,NaN,NaN,NaN,NaN,NaN,Ni,NaN,moderate
+MOF-545,NaN,NaN,14400.0,CO,water,NaN,NaN,NaN,NaN,Co,NaN,moderate
+MOF-545,NaN,NaN,NaN,CO,water,NaN,NaN,NaN,NaN,Co,NaN,moderate
+MOF-545,274.15,NaN,10800.0,CH4,NaN,NaN,NaN,NaN,NaN,Ni,NaN,moderate
+MOF-545,275.15,NaN,7200.0,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni",50.0,moderate
+MOF-545,276.15,NaN,2.0,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni",5.0,moderate
+MOF-545,291.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,moderate
+MOF-545,NaN,NaN,247.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Ru",NaN,moderate
+MOF-545,NaN,NaN,NaN,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni",25.5,moderate
+MOF-54550,291.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-55,218.15,NaN,NaN,"CO, CO2",NaN,NaN,NaN,3000.0,NaN,"Ag, Co",NaN,high
+MOF-74,NaN,NaN,NaN,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,NaN,NaN,517.0,NaN,DMF,NaN,NaN,NaN,NaN,NaN,NaN,high
+MOF-74,NaN,NaN,3600.0,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",NaN,high
+MOF-74,NaN,NaN,7200.0,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",NaN,high
+MOF-74,NaN,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",NaN,high
+MOF-74,NaN,NaN,82800.0,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,NaN,NaN,NaN,NaN,DMF,NaN,NaN,NaN,NaN,NaN,NaN,high
+MOF-74,NaN,NaN,5.0,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,NaN,NaN,NaN,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,NaN,NaN,NaN,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,NaN,NaN,NaN,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,NaN,NaN,NaN,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,NaN,NaN,NaN,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,NaN,NaN,801.0,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",21.0,low
+MOF-74,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,NaN,NaN,2.0,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",NaN,high
+MOF-74,NaN,NaN,74.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,206.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,262.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,264.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,265.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,266.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",84.0,high
+MOF-74,269.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,272.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,272.76,NaN,21600.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,273.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,273.179,NaN,37.0,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,273.71,NaN,3600.0,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,274.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,274.15,NaN,NaN,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,275.15,NaN,74.0,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",0.9,high
+MOF-74,275.15,NaN,3600.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,275.15,NaN,10800.0,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",NaN,high
+MOF-74,275.15,NaN,NaN,"CO, ethylene",water,NaN,NaN,NaN,NaN,"Co, Ru",100.0,high
+MOF-74,275.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,275.15,NaN,NaN,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,275.15,NaN,NaN,"CO, methanol",methanol,NaN,NaN,NaN,NaN,Co,NaN,high
+MOF-74,276.15,NaN,7200.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,277.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,277.15,NaN,NaN,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,278.15,NaN,10800.0,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,278.15,NaN,NaN,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,279.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,281.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,286.15,NaN,64800.0,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,289.15,NaN,NaN,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,301.15,NaN,74.0,NaN,"DMF, water",NaN,NaN,NaN,NaN,Ni,40.0,high
+MOF-74,315.15,NaN,3.0,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,348.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,373.15,NaN,26.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,374.15,NaN,7200.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,433.15,NaN,NaN,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,473.15,NaN,NaN,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,503.15,NaN,7200.0,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,671.15,NaN,NaN,"CO, ethylene",water,NaN,NaN,NaN,NaN,"Co, Ru",NaN,high
+MOF-74,693.15,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",NaN,high
+MOF-74,860.15,NaN,NaN,"CO, ethylene",water,NaN,NaN,NaN,NaN,"Co, Ru",45.0,high
+MOF-74,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,NaN,NaN,5400.0,"CO, CO2, methanol","methanol, water",NaN,NaN,1000.0,0.56,"Co, Ir, Ni",NaN,high
+MOF-74,NaN,NaN,NaN,"CO, ethylene",water,NaN,NaN,NaN,NaN,"Co, Ru",NaN,high
+MOF-74,NaN,NaN,2.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+MOF-74,NaN,NaN,7200.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-801,291.15,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+MOF-808,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,NaN,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,NaN,NaN,7200.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",1.4,high
+MOF-808,NaN,NaN,2.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",11.0,high
+MOF-808,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,206.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,262.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,272.15,NaN,4.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,272.15,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,273.15,NaN,14400.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",99.0,high
+MOF-808,273.23999999999995,NaN,19.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,273.298,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,273.63,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,273.92999999999995,NaN,3600.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,274.15,NaN,21600.0,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,274.15,NaN,25920.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,274.35,NaN,4.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,275.15,NaN,808.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,275.15,NaN,25200.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",23.88,high
+MOF-808,275.15,NaN,64800.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",98.0,high
+MOF-808,275.15,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,275.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,276.15,NaN,1.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,276.15,NaN,808.0,NaN,DMF,Zr,BTC,NaN,NaN,NaN,NaN,high
+MOF-808,276.15,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,277.15,NaN,1.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,277.15,NaN,2.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,277.15,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,278.15,NaN,21600.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,281.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,281.15,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,284.15,NaN,2.0,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",1.0,low
+MOF-808,285.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,285.15,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,286.15,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,290.15,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,298.0,NaN,3600.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,298.0,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,301.15,NaN,82800.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,304.15,NaN,57600.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,310.15,NaN,4800.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,333.15,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,373.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,374.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,393.15,NaN,2.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,403.15,NaN,28800.0,NaN,DMF,Zr,BTC,NaN,NaN,NaN,NaN,high
+MOF-808,403.15,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,423.15,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,606.15,NaN,3600.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,1119.15,NaN,808.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,NaN,NaN,86400.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,NaN,NaN,3600.0,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,NaN,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,NaN,NaN,7200.0,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,NaN,NaN,14400.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,NaN,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,NaN,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,NaN,NaN,2400.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,NaN,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,NaN,NaN,7200.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,NaN,NaN,28800.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,NaN,NaN,NaN,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,NaN,NaN,NaN,NaN,NaN,Zr,BTC,NaN,NaN,NaN,NaN,high
+MRA-5,NaN,NaN,7200.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ru",NaN,high
+MU-4,NaN,NaN,NaN,"CH4, CO2",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+MU-4,298.0,NaN,NaN,"CH4, CO2",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+MU-4,373.15,NaN,NaN,"CH4, CO2",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+MU-4,374.15,NaN,NaN,"CH4, CO2",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+MU-8,NaN,NaN,NaN,"CH4, CO2",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+MU-8,298.0,NaN,NaN,"CH4, CO2",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+MU-8,373.15,NaN,NaN,"CH4, CO2",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+MU-8,374.15,NaN,NaN,"CH4, CO2",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+MUF-17,NaN,NaN,NaN,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+MUF-17,275.15,NaN,NaN,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+MUF-17,279.25,NaN,20160.0,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+MUF-17,282.15,1.0,17.0,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+MUF-17,293.0,NaN,NaN,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+MUF-17,298.0,NaN,7200.0,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+MUF-17,298.0,NaN,NaN,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+MUF-17,303.15,NaN,NaN,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+MUF-17,328.15,NaN,60.0,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+MUF-17,373.15,NaN,NaN,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+MUF-17,374.15,NaN,NaN,"CH4, CO, CO2",H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NENU-10,NaN,NaN,10.0,"CH4, CO, CO2",NaN,NaN,NaN,3000.0,NaN,"Ag, Co, Pd, Pt",NaN,high
+NKU-101,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+NKU-101,311.15,NaN,4.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+NKU-101,314.15,NaN,7200.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+NKU-101,316.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+NNU-13,275.15,5.0,3600.0,"CH4, CO",H2O,NaN,NaN,NaN,NaN,"Co, Ni, Pt, Ru",96.6,high
+NNU-13,276.15,NaN,3600.0,"CH4, CO",H2O,NaN,NaN,NaN,NaN,"Co, Ni, Pt, Ru",NaN,high
+NNU-13,277.15,NaN,2.0,"CH4, CO",H2O,NaN,NaN,NaN,NaN,"Co, Ni, Pt, Ru",NaN,high
+NNU-13,NaN,NaN,7200.0,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+NNU-14,NaN,NaN,7200.0,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+NNU-17,291.15,NaN,NaN,CO2,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+NNU-28,NaN,NaN,NaN,"CO, formate","DMF, water",NaN,NaN,NaN,NaN,Co,NaN,high
+NNU-31,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-31,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-31,206.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-31,262.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-31,273.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-31,275.15,NaN,7200.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-31,276.15,NaN,21600.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-31,276.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-31,278.15,NaN,3600.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-36,275.15,NaN,2.0,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+NNU-36,277.15,NaN,14400.0,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+NNU-36,281.15,NaN,7200.0,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+NNU-55,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-55,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-55,206.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-55,262.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-55,275.15,NaN,3600.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-55,276.15,NaN,7200.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-55,276.15,NaN,21600.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NPC-1000,NaN,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,NaN,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,NaN,NaN,7200.0,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,206.15,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,264.15,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,265.15,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,265.15,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,269.15,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,272.15,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,273.15,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,275.15,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,276.15,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,277.15,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,281.15,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-1000,348.15,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+NPC-4,275.15,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,low
+NPC-4,860.15,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,low
+NPC-4,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,low
+NU-1,NaN,NaN,7.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+NU-1000,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+NU-1000,NaN,NaN,21600.0,"CH4, CO, CO2",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Ru",NaN,moderate
+NU-1000,275.15,NaN,2014.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+NU-1000,275.15,NaN,7200.0,"CH4, CO, CO2",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Ru",NaN,moderate
+NU-1000,275.15,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+NU-1000,276.15,NaN,2.0,"CH4, CO, CO2",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni, Ru",5.0,moderate
+NU-1000,860.15,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+NU-1000,NaN,NaN,2.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+OW-30,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,Pt,NaN,high
+PCN-136,NaN,NaN,NaN,"CO, formate","DMF, water",NaN,NaN,NaN,NaN,Co,NaN,high
+PCN-137,NaN,NaN,28800.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+PCN-138,NaN,NaN,28800.0,formate,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+PCN-21,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+PCN-22,NaN,NaN,NaN,"CO, formate",water,NaN,NaN,NaN,NaN,"Co, Ni, Pt, Ru",NaN,high
+PCN-22,303.15,NaN,247.0,"CO, formate",water,NaN,NaN,NaN,NaN,"Co, Ni, Pt, Ru",80.6,high
+PCN-221,NaN,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ni",NaN,high
+PCN-221,275.15,NaN,10800.0,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ni",NaN,high
+PCN-221,693.15,NaN,NaN,"CH4, CO, CO2, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ni",NaN,high
+PCN-222,NaN,NaN,NaN,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni",99.0,high
+PCN-222,206.15,NaN,7200.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ru",NaN,high
+PCN-222,274.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-222,275.15,NaN,2.0,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+PCN-222,275.15,NaN,7200.0,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni",5.0,low
+PCN-222,275.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-222,276.15,NaN,2.0,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni",52.5,moderate
+PCN-222,276.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-222,277.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-222,286.15,NaN,21600.0,NaN,NaN,NaN,NaN,NaN,NaN,Ru,NaN,high
+PCN-222,345.15,NaN,10800.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-222,353.15,NaN,3.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-222,355.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",4.3,high
+PCN-222,363.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-222,367.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-222,379.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-222,380.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-222,381.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-222,854.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+PCN-222,NaN,NaN,247.0,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Co, Ni",80.6,high
+PCN-222,NaN,NaN,NaN,"CH4, CO, CO2, ethylene",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni",81.0,high
+PCN-223,303.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+PCN-224,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ir",NaN,high
+PCN-224,NaN,NaN,10800.0,"CH4, CO, CO2, formate",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni",NaN,high
+PCN-224,NaN,NaN,3600.0,"CH4, CO, CO2, formate",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni",NaN,high
+PCN-224,275.15,NaN,NaN,"CH4, CO, CO2, formate",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni",NaN,high
+PCN-224,275.15,NaN,7200.0,"CH4, CO, CO2, formate",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni",NaN,high
+PCN-224,275.15,NaN,7200.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ir",NaN,high
+PCN-224,276.15,NaN,2.0,"CH4, CO, CO2, formate",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni",5.0,high
+PCN-224,693.15,NaN,NaN,"CH4, CO, CO2, formate",DMF,NaN,NaN,3000.0,NaN,"Ag, Co, Ni",NaN,high
+PCN-224,NaN,NaN,NaN,CO,water,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+PCN-226,274.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+PCN-226,275.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+PCN-226,276.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+PCN-226,277.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+PCN-226,345.15,NaN,10800.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",20.0,moderate
+PCN-226,353.15,NaN,7200.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+PCN-226,355.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",4.3,low
+PCN-226,360.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+PCN-226,361.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+PCN-226,367.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+PCN-226,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,moderate
+PCN-226,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Pt",NaN,moderate
+PCN-250,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-250,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-250,206.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-250,262.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-250,275.15,NaN,3600.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-250,276.15,NaN,7200.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-250,276.15,NaN,21600.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+PCN-601,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+PCN-777,NaN,NaN,2.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ru",NaN,high
+PDI-2021,NaN,NaN,NaN,CO2,NaN,NaN,NaN,3000.0,NaN,NaN,NaN,high
+PO-5,275.15,NaN,7200.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,71.0,high
+PPF-3,NaN,NaN,NaN,"CH4, CO, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ni",NaN,high
+PPF-3,275.15,NaN,10800.0,"CH4, CO, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ni",NaN,high
+PPF-3,693.15,NaN,NaN,"CH4, CO, formate",NaN,NaN,NaN,3000.0,NaN,"Co, Ni",NaN,high
+PZS-2019,NaN,NaN,17.0,NaN,NaN,NaN,NaN,1000.0,0.56,NaN,NaN,high
+RPG-2017,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+SBMOF-1,298.0,1.0,2.0,CO,NaN,NaN,NaN,NaN,NaN,Co,79.0,high
+SI-1001,NaN,NaN,801.0,"CO, methanol",methanol,NaN,NaN,1000.0,0.56,Co,NaN,high
+SIM-1,NaN,NaN,2.0,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+SION-105,276.15,NaN,NaN,"CH4, CO, CO2",NaN,NaN,NaN,3000.0,NaN,"Co, Ni, Pd, Pt, Ru",NaN,low
+SION-105,285.65,NaN,NaN,"CH4, CO, CO2",NaN,NaN,NaN,3000.0,NaN,"Co, Ni, Pd, Pt, Ru",NaN,low
+SION-105,292.75,NaN,NaN,"CH4, CO, CO2",NaN,NaN,NaN,3000.0,NaN,"Co, Ni, Pd, Pt, Ru",NaN,low
+SION-105,312.25,NaN,NaN,"CH4, CO, CO2",NaN,NaN,NaN,3000.0,NaN,"Co, Ni, Pd, Pt, Ru",NaN,low
+SION-105,318.15,NaN,NaN,"CH4, CO, CO2",NaN,NaN,NaN,3000.0,NaN,"Co, Ni, Pd, Pt, Ru",NaN,low
+SION-105,343.15,NaN,NaN,"CH4, CO, CO2",NaN,NaN,NaN,3000.0,NaN,"Co, Ni, Pd, Pt, Ru",NaN,low
+SION-105,344.15,NaN,NaN,"CH4, CO, CO2",NaN,NaN,NaN,3000.0,NaN,"Co, Ni, Pd, Pt, Ru",NaN,low
+SION-105,353.15,NaN,NaN,"CH4, CO, CO2",NaN,NaN,NaN,3000.0,NaN,"Co, Ni, Pd, Pt, Ru",NaN,low
+SION-105,371.15,1.01325,3600.0,"CH4, CO, CO2",NaN,NaN,NaN,3000.0,NaN,"Co, Ni, Pd, Pt, Ru",NaN,low
+SU-70,NaN,NaN,42.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+SUMOF-3,NaN,NaN,60.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+SUMOF-4,NaN,NaN,5.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+TAPB-1,272.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+TCPP-0,NaN,NaN,3600.0,NaN,NaN,NaN,NaN,NaN,NaN,Pt,NaN,high
+TDX-01,272.15,NaN,NaN,"CO, ethylene",NaN,NaN,NaN,NaN,NaN,Co,NaN,moderate
+TDX-01,272.15,NaN,NaN,NaN,water,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+TDX-01,275.15,NaN,NaN,"CO, ethylene",NaN,NaN,NaN,NaN,NaN,Co,NaN,moderate
+TDX-1,373.0,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+TDX-1,653.0,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+UIO-66,274.15,NaN,NaN,CO,NaN,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,275.15,NaN,NaN,CO,NaN,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,276.15,NaN,NaN,CO,NaN,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,277.15,NaN,NaN,CO,NaN,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,345.15,NaN,10800.0,CO,NaN,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,353.15,NaN,NaN,CO,NaN,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,355.15,NaN,NaN,CO,NaN,Zr,BDC,NaN,NaN,"Co, Ni, Pt",4.3,high
+UIO-66,367.15,NaN,NaN,CO,NaN,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-67,206.15,NaN,NaN,NaN,NaN,Zr,BDC,3000.0,NaN,NaN,NaN,high
+UMCM-1,NaN,NaN,NaN,NaN,NaN,Zn,BTC,560.0,NaN,NaN,NaN,high
+UNLPF-10,272.15,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+UNLPF-10,283.15,NaN,4.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+UU-100,275.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+UU-100,860.15,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+UU-100,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,Co,NaN,high
+UV-2550,NaN,NaN,1800.0,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+UIO-66,NaN,NaN,1800.0,"CO, methanol","DMF, methanol",Zr,BDC,NaN,NaN,Co,NaN,high
+UIO-66,NaN,1.01325,7200.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",97.7,low
+UIO-66,NaN,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",50.0,low
+UIO-66,NaN,NaN,7.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,NaN,NaN,2.0,"CO, methanol","DMF, methanol",Zr,BDC,NaN,NaN,Co,100.0,high
+UIO-66,NaN,NaN,NaN,NaN,NaN,Zr,BDC,1800.0,0.9,NaN,NaN,high
+UIO-66,NaN,NaN,7200.0,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,NaN,NaN,30.0,"CO, methanol","DMF, methanol",Zr,BDC,NaN,NaN,Co,NaN,high
+UIO-66,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,205.15,NaN,4.0,"CO, CO2, formate",water,Zr,BDC,NaN,NaN,"Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-66,206.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,206.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,206.15,NaN,NaN,CO,NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-66,207.15,NaN,2.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,207.15,NaN,2.0,NaN,NaN,Zr,BDC,NaN,NaN,NaN,NaN,low
+UIO-66,207.15,NaN,7200.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,207.15,NaN,NaN,CO,"DMF, water",Zr,BDC,NaN,NaN,"Co, Ir, Pd",NaN,high
+UIO-66,207.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,207.15,NaN,NaN,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,low
+UIO-66,207.15,NaN,NaN,"CO, CO2, formate",water,Zr,BDC,NaN,NaN,"Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-66,262.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,271.54999999999995,NaN,43200.0,"CO, methanol","methanol, water",Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-66,272.76,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,273.25,NaN,NaN,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,low
+UIO-66,273.92,NaN,3.0,NaN,NaN,Zr,BDC,1800.0,0.9,NaN,NaN,high
+UIO-66,274.01,NaN,66.0,NaN,NaN,Zr,BDC,1800.0,0.9,NaN,NaN,high
+UIO-66,274.15,NaN,NaN,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,low
+UIO-66,274.15,NaN,3600.0,CO,"DMF, water",Zr,BDC,NaN,NaN,"Co, Ir, Pd",NaN,high
+UIO-66,274.15,NaN,3600.0,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,low
+UIO-66,274.15,NaN,14400.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,274.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,274.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,274.15,NaN,NaN,CO,water,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,274.15,NaN,NaN,CO,NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-66,275.15,2.0,2.0,CO,"DMF, water",Zr,BDC,NaN,NaN,"Co, Ir, Pd",2.51,low
+UIO-66,275.15,NaN,2.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",94.6,low
+UIO-66,275.15,0.31006,66.0,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",65.0,low
+UIO-66,275.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",80.9,low
+UIO-66,275.15,NaN,1.0,"CO, CO2, formate",water,Zr,BDC,NaN,NaN,"Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-66,275.15,NaN,2.0,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,low
+UIO-66,275.15,NaN,2.0,"CO, CO2, formate",water,Zr,BDC,NaN,NaN,"Co, Ir, Ni, Pt, Ru",80.0,high
+UIO-66,275.15,NaN,4.0,CO,"DMF, water",Zr,BDC,NaN,NaN,"Co, Ir, Pd",NaN,high
+UIO-66,275.15,NaN,4.0,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",6.0,low
+UIO-66,275.15,NaN,1800.0,"CO, methanol","DMF, methanol",Zr,BDC,NaN,NaN,Co,NaN,high
+UIO-66,275.15,NaN,3600.0,"CO, CO2, formate",water,Zr,BDC,NaN,NaN,"Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-66,275.15,NaN,3600.0,"CO, methanol","methanol, water",Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-66,275.15,NaN,7200.0,CO,"DMF, water",Zr,BDC,NaN,NaN,"Co, Ir, Pd",NaN,high
+UIO-66,275.15,NaN,NaN,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,low
+UIO-66,275.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,275.15,NaN,NaN,CO,water,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,275.15,NaN,NaN,"CO, methanol","methanol, water",Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-66,275.15,NaN,NaN,NaN,NaN,Zr,BDC,1800.0,0.9,NaN,NaN,high
+UIO-66,276.15,2.0,4.0,"CO, methanol","methanol, water",Zr,BDC,NaN,NaN,"Co, Ru",0.92,high
+UIO-66,276.15,NaN,2.0,"CO, methanol","methanol, water",Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-66,276.15,NaN,7200.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,276.15,NaN,18000.0,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,low
+UIO-66,276.15,NaN,NaN,"CO, CO2, formate",water,Zr,BDC,NaN,NaN,"Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-66,276.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,276.15,NaN,NaN,CO,water,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,277.15,NaN,4.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,277.15,NaN,7200.0,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,low
+UIO-66,277.15,NaN,NaN,CO,water,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,278.15,NaN,NaN,CO,"DMF, water",Zr,BDC,NaN,NaN,"Co, Ir, Pd",NaN,high
+UIO-66,278.15,NaN,NaN,"CO, methanol","methanol, water",Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-66,279.15,NaN,1.0,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,low
+UIO-66,279.15,NaN,NaN,"CO, CO2, formate",water,Zr,BDC,NaN,NaN,"Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-66,279.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,281.15,NaN,120.0,CO,"DMF, water",Zr,BDC,NaN,NaN,"Co, Ir, Pd",NaN,high
+UIO-66,282.15,NaN,10800.0,CO,NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-66,285.65,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,286.15,NaN,21600.0,NaN,NaN,Zr,BDC,NaN,NaN,Ru,NaN,high
+UIO-66,291.15,NaN,7200.0,"CO, CO2, methanol",methanol,Zr,BDC,NaN,NaN,Co,NaN,high
+UIO-66,291.15,NaN,21600.0,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,292.75,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,296.15,NaN,3600.0,"CO, CO2, formate",water,Zr,BDC,NaN,NaN,"Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-66,298.0,NaN,3600.0,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,298.0,NaN,20160.0,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",1.0,low
+UIO-66,312.25,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,318.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,323.15,NaN,21600.0,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,low
+UIO-66,339.15,NaN,3600.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",94.0,low
+UIO-66,343.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,344.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,345.15,NaN,10800.0,CO,water,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,353.15,NaN,120.0,CO,"DMF, water",Zr,BDC,NaN,NaN,"Co, Ir, Pd",NaN,high
+UIO-66,353.15,NaN,290.0,"CO, CO2, formate",water,Zr,BDC,NaN,NaN,"Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-66,353.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,353.15,NaN,NaN,CO,water,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,355.15,NaN,NaN,CO,water,Zr,BDC,NaN,NaN,"Co, Ni, Pt",4.3,high
+UIO-66,367.15,NaN,NaN,CO,water,Zr,BDC,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,371.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,373.15,NaN,2.0,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,373.15,NaN,NaN,CO,"DMF, water",Zr,BDC,NaN,NaN,"Co, Ir, Pd",NaN,high
+UIO-66,374.15,NaN,21600.0,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,393.15,NaN,43200.0,CO,"DMF, water",Zr,BDC,NaN,NaN,"Co, Ir, Pd",NaN,high
+UIO-66,453.15,NaN,60.0,CO,"DMF, water",Zr,BDC,NaN,NaN,"Co, Ir, Pd",NaN,high
+UIO-66,473.15,NaN,3600.0,CO,"DMF, water",Zr,BDC,NaN,NaN,"Co, Ir, Pd",NaN,high
+UIO-66,551.15,NaN,NaN,NaN,NaN,Zr,BDC,1800.0,0.9,NaN,NaN,high
+UIO-66,571.15,NaN,7200.0,"CO, CO2, formate",water,Zr,BDC,NaN,NaN,"Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-66,573.15,NaN,28800.0,CO,"DMF, water",Zr,BDC,NaN,NaN,"Co, Ir, Pd",NaN,high
+UIO-66,574.15,NaN,10800.0,"CO, CO2, formate",water,Zr,BDC,NaN,NaN,"Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-66,673.15,NaN,7200.0,"CO, methanol","methanol, water",Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-66,673.15,NaN,NaN,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,low
+UIO-66,693.15,NaN,10800.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",2.51,low
+UIO-66,773.15,NaN,2.0,"CO, methanol","methanol, water",Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-66,773.15,NaN,NaN,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,low
+UIO-66,860.15,NaN,3.0,"CO, CO2, formate",water,Zr,BDC,NaN,NaN,"Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-66,873.15,NaN,NaN,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,low
+UIO-66,1173.15,NaN,NaN,NaN,NaN,Zr,BDC,NaN,NaN,NaN,NaN,high
+UIO-66,NaN,NaN,2.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+UIO-66,NaN,NaN,67.0,"CO, CO2, formate",water,Zr,BDC,NaN,NaN,"Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-66,NaN,NaN,NaN,NaN,NaN,Zr,BDC,1000.0,0.56,NaN,NaN,high
+UIO-67,NaN,NaN,12.0,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",NaN,high
+UIO-67,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,NaN,NaN,NaN,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",NaN,high
+UIO-67,NaN,NaN,21600.0,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",NaN,high
+UIO-67,NaN,NaN,NaN,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",NaN,high
+UIO-67,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,NaN,NaN,5400.0,"CO, formate",water,Zr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-67,NaN,NaN,43200.0,"CO, CO2, formate",acetonitrile,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-67,NaN,NaN,59.0,"CO, CO2, formate",acetonitrile,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-67,NaN,NaN,67.0,"CO, CO2, formate",acetonitrile,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-67,NaN,NaN,26.0,"CO, CO2, formate",acetonitrile,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-67,NaN,NaN,7200.0,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,206.15,0.75252,10800.0,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",28.2,high
+UIO-67,206.15,NaN,12.0,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,206.15,NaN,18.0,"CO, CO2, formate",acetonitrile,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-67,206.15,NaN,236.0,"CO, formate",water,Zr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-67,206.15,NaN,64800.0,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,206.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,206.15,NaN,NaN,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",NaN,high
+UIO-67,207.15,NaN,NaN,"CO, formate",water,Zr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-67,262.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,264.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,265.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,269.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,272.15,NaN,7200.0,"CO, CO2, formate",acetonitrile,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-67,272.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,272.76,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,273.15,NaN,2.0,"CO, CO2",NaN,Zr,BDC,NaN,NaN,Co,NaN,high
+UIO-67,273.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,275.15,NaN,12.0,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,275.15,NaN,67.0,"CO, formate",water,Zr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-67,275.15,NaN,158.0,"CO, formate",water,Zr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pt, Ru",30.0,moderate
+UIO-67,275.15,NaN,7200.0,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,275.15,NaN,21600.0,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,275.15,NaN,21600.0,"CO, formate",water,Zr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-67,275.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,275.15,NaN,NaN,"CO, CO2",NaN,Zr,BDC,NaN,NaN,Co,NaN,high
+UIO-67,275.15,NaN,NaN,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",NaN,high
+UIO-67,276.15,1.01325,2.0,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",5.0,high
+UIO-67,276.15,NaN,86400.0,"CO, formate",water,Zr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-67,276.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,276.15,NaN,NaN,"CO, CO2",NaN,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-67,277.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,278.15,NaN,NaN,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",NaN,high
+UIO-67,279.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,280.15,NaN,NaN,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",NaN,high
+UIO-67,281.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,282.15,NaN,67.0,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",NaN,high
+UIO-67,285.15,NaN,13.0,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",20.0,high
+UIO-67,285.15,NaN,7200.0,"CO, CO2, formate",acetonitrile,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-67,285.15,NaN,10800.0,"CO, formate",water,Zr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-67,285.15,NaN,43200.0,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",NaN,high
+UIO-67,285.65,NaN,NaN,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,286.15,0.75231,3600.0,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",7.0,low
+UIO-67,287.75,NaN,5400.0,"CO, CO2, formate",acetonitrile,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-67,288.75,NaN,43200.0,"CO, CO2, formate",acetonitrile,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-67,292.75,NaN,NaN,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,298.0,NaN,7200.0,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,299.15,NaN,2.0,"CO, formate",water,Zr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-67,304.15,NaN,NaN,"CO, formate",water,Zr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-67,312.25,NaN,3600.0,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,318.15,NaN,NaN,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,343.15,NaN,NaN,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,344.15,NaN,NaN,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,348.15,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,353.15,NaN,NaN,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,363.15,NaN,59400.0,"CO, CO2, formate",acetonitrile,Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-67,371.15,NaN,21600.0,"CH4, CO, CO2, formate","DMF, H2O",Zr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,373.15,NaN,3600.0,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,374.15,NaN,7200.0,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,393.15,NaN,86400.0,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",NaN,high
+UIO-67,860.15,NaN,NaN,"CO, formate",water,Zr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pt, Ru",80.6,high
+UIO-67,NaN,NaN,2.0,"CO, CO2, formate","DMF, water",Zr,BDC,NaN,NaN,"Co, Pt, Ru",NaN,high
+UIO-67,NaN,NaN,NaN,"CO, CO2",NaN,Zr,BDC,NaN,NaN,Co,NaN,high
+UIO-67,NaN,NaN,67.0,"CO, formate",water,Zr,BDC,NaN,NaN,"Ag, Co, Ir, Ni, Pt, Ru",NaN,high
+UIO-67,NaN,NaN,NaN,"CO2, methanol",methanol,Zr,BDC,1000.0,0.56,Pt,NaN,high
+UIO-67,NaN,NaN,NaN,NaN,NaN,Zr,BDC,20.0,0.58,Ru,NaN,high
+UIO-6712,206.15,NaN,NaN,NaN,NaN,Zr,BDC,NaN,NaN,NaN,NaN,low
+UIO-678,206.15,NaN,NaN,NaN,NaN,Zr,BDC,NaN,NaN,NaN,NaN,low
+UIO-68,NaN,NaN,7200.0,"CH4, CO, CO2, formate",NaN,Zr,BDC,3000.0,NaN,"Ag, Co, Pd, Pt, Ru",NaN,moderate
+UIO-68,NaN,NaN,NaN,"CH4, CO, CO2",DMF,Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,moderate
+UIO-68,NaN,NaN,NaN,"CH4, CO, CO2",DMF,Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,moderate
+UIO-68,205.15,NaN,3600.0,"CH4, CO, CO2, formate",NaN,Zr,BDC,3000.0,NaN,"Ag, Co, Pd, Pt, Ru",2.0,moderate
+UIO-68,206.15,NaN,NaN,"CH4, CO, CO2",DMF,Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,moderate
+UIO-68,262.15,NaN,NaN,"CH4, CO, CO2",DMF,Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,moderate
+UIO-68,272.76,NaN,21600.0,"CH4, CO, CO2",DMF,Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,moderate
+UIO-68,275.15,NaN,3600.0,"CH4, CO, CO2",DMF,Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,moderate
+UIO-68,276.15,NaN,7200.0,"CH4, CO, CO2",DMF,Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,moderate
+UIO-68,279.15,NaN,NaN,"CH4, CO, CO2",DMF,Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,moderate
+UIO-68,574.15,NaN,NaN,"CO, formate",NaN,Zr,BDC,NaN,NaN,Co,1.8,moderate
+UIO-68,NaN,NaN,NaN,NaN,NaN,Zr,BDC,NaN,NaN,Ru,NaN,moderate
+UIO-69,NaN,NaN,NaN,NaN,NaN,Zr,BDC,NaN,NaN,Ru,NaN,low
+WOC-1,275.15,NaN,64800.0,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ru",NaN,high
+ZIF-108,NaN,NaN,2.0,CO,NaN,Zn,2-MIM,NaN,NaN,Co,NaN,high
+ZIF-6,206.15,NaN,1800.0,"CH4, CO, CO2",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-6,274.15,NaN,7200.0,"CH4, CO, CO2",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-6,275.15,NaN,2.0,"CH4, CO, CO2",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-6,276.15,NaN,4.0,"CH4, CO, CO2",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-6,277.15,NaN,21600.0,"CH4, CO, CO2",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-67,NaN,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Co,2-MIM,3000.0,NaN,"Co, Ni, Pt, Ru",NaN,high
+ZIF-67,NaN,NaN,67.0,"CH4, CO, CO2, formate, methanol",methanol,Co,2-MIM,3000.0,NaN,"Co, Ni, Pt, Ru",NaN,high
+ZIF-67,NaN,NaN,21600.0,"CO, CO2",DMF,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,NaN,NaN,NaN,"CO, CO2",DMF,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,206.15,NaN,4.0,CO,NaN,Co,2-MIM,NaN,NaN,Co,NaN,high
+ZIF-67,206.15,NaN,1800.0,"CH4, CO, CO2",NaN,Co,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-67,206.15,NaN,7200.0,"CO, CO2",DMF,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,206.15,NaN,10800.0,CO,NaN,Co,2-MIM,NaN,NaN,Co,1.11,low
+ZIF-67,262.15,NaN,NaN,"CO, CO2",DMF,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,265.15,NaN,2.0,"CH4, CO, CO2, formate, methanol",methanol,Co,2-MIM,3000.0,NaN,"Co, Ni, Pt, Ru",NaN,high
+ZIF-67,273.0,NaN,3600.0,"CO, CO2",DMF,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,274.15,NaN,7200.0,"CH4, CO, CO2",NaN,Co,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-67,274.15,NaN,7200.0,"CH4, CO, CO2, formate, methanol",methanol,Co,2-MIM,3000.0,NaN,"Co, Ni, Pt, Ru",NaN,high
+ZIF-67,274.15,NaN,NaN,CO,water,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,275.15,NaN,2.0,"CH4, CO, CO2",NaN,Co,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-67,275.15,NaN,2.0,CO,NaN,Co,2-MIM,NaN,NaN,"Co, Ru",0.92,high
+ZIF-67,275.15,NaN,3600.0,"CH4, CO, CO2, formate, methanol",methanol,Co,2-MIM,3000.0,NaN,"Co, Ni, Pt, Ru",NaN,high
+ZIF-67,275.15,NaN,3600.0,CO,NaN,Co,2-MIM,NaN,NaN,"Co, Ru",NaN,high
+ZIF-67,275.15,NaN,10800.0,"CH4, CO, CO2, formate, methanol",methanol,Co,2-MIM,3000.0,NaN,"Co, Ni, Pt, Ru",35.0,high
+ZIF-67,275.15,NaN,36000.0,CO,NaN,Co,2-MIM,NaN,NaN,Co,NaN,high
+ZIF-67,275.15,NaN,NaN,CO,water,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,276.15,2.0,7200.0,CO,NaN,Co,2-MIM,NaN,NaN,"Co, Ru",1.0,high
+ZIF-67,276.15,NaN,4.0,"CH4, CO, CO2",NaN,Co,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-67,276.15,NaN,NaN,CO,water,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,277.15,NaN,67.0,CO,NaN,Co,2-MIM,NaN,NaN,Co,NaN,high
+ZIF-67,277.15,NaN,21600.0,"CH4, CO, CO2",NaN,Co,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-67,277.15,NaN,NaN,CO,water,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,292.15,NaN,NaN,CO,water,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,304.15,NaN,NaN,CO,water,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,345.15,NaN,10800.0,CO,water,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",11.5,high
+ZIF-67,353.15,NaN,7200.0,CO,water,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",20.2,high
+ZIF-67,355.15,NaN,NaN,CO,water,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",4.3,low
+ZIF-67,367.15,NaN,NaN,CO,water,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,383.15,NaN,NaN,CO,water,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,384.15,NaN,NaN,CO,water,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-67,693.15,NaN,NaN,"CH4, CO, CO2, formate, methanol",methanol,Co,2-MIM,3000.0,NaN,"Co, Ni, Pt, Ru",NaN,high
+ZIF-67,973.15,NaN,36000.0,CO,NaN,Co,2-MIM,NaN,NaN,Co,NaN,high
+ZIF-67,NaN,1.0,3.0,CO,NaN,Co,2-MIM,NaN,NaN,Co,NaN,high
+ZIF-68,NaN,NaN,1.4,NaN,NaN,Zn,2-MIM,NaN,NaN,NaN,NaN,moderate
+ZIF-7,NaN,NaN,2.0,CO,NaN,Zn,2-MIM,NaN,NaN,Co,NaN,moderate
+ZIF-7,NaN,NaN,NaN,CO2,NaN,Zn,2-MIM,3000.0,NaN,Ag,NaN,moderate
+ZIF-8,NaN,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,NaN,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,NaN,NaN,222.0,CO,water,Zn,2-MIM,NaN,NaN,"Co, Ni, Pd, Ru",85.0,high
+ZIF-8,NaN,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,NaN,NaN,3600.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,NaN,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,NaN,NaN,7200.0,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,206.15,NaN,14400.0,"CH4, CO",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-8,206.15,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,206.15,NaN,NaN,"CO, ethanol",ethanol,Zn,2-MIM,NaN,NaN,"Ag, Co, Ni",NaN,high
+ZIF-8,262.15,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,264.15,NaN,8.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,264.15,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,265.15,NaN,1020.0,CO,DMF,Zn,2-MIM,NaN,NaN,"Co, Ni",90.0,high
+ZIF-8,265.15,NaN,7200.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,265.15,NaN,28800.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,265.15,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,265.15,NaN,NaN,CO,NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,265.15,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,269.15,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,272.15,NaN,3600.0,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,272.15,NaN,NaN,"CO, CO2",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-8,273.15,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,273.65,NaN,28800.0,"CO, CO2",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",88.5,high
+ZIF-8,274.15,NaN,4.0,"CH4, CO",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-8,274.15,NaN,3600.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,274.15,NaN,14400.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,274.15,NaN,NaN,CO,NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,275.15,40.0,10800.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",100.0,high
+ZIF-8,275.15,NaN,1.0,"CH4, CO",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-8,275.15,NaN,2.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,275.15,NaN,7200.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,275.15,NaN,21600.0,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,275.15,NaN,NaN,CO,NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,275.15,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,276.15,NaN,2.0,"CO, CO2",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",65.0,high
+ZIF-8,276.15,NaN,14400.0,"CH4, CO",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-8,276.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,276.15,NaN,NaN,CO,NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,276.15,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,277.15,NaN,7200.0,"CH4, CO",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-8,277.15,NaN,21600.0,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,277.15,NaN,NaN,CO,NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,277.15,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,277.15,NaN,NaN,"CO, CO2",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni",81.0,high
+ZIF-8,279.15,NaN,29.0,CO,water,Zn,2-MIM,NaN,NaN,"Co, Ni, Pd, Ru",79.0,high
+ZIF-8,281.15,NaN,7200.0,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,285.65,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,292.75,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,310.15,NaN,7200.0,CO,DMF,Zn,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-8,312.25,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,318.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,343.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,344.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,345.15,NaN,10800.0,CO,NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",44.0,high
+ZIF-8,348.15,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,353.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,353.15,NaN,NaN,CO,NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,355.15,NaN,NaN,CO,NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",4.3,moderate
+ZIF-8,367.15,NaN,NaN,CO,NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,370.15,NaN,NaN,CO,NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,371.15,NaN,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,385.15,NaN,NaN,CO,NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,386.15,NaN,NaN,CO,NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,693.15,1.01325,NaN,"CH4, CO, CO2, ethanol, formate, methanol","ethanol, methanol",Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-8,773.15,NaN,42.0,CO,DMF,Zn,2-MIM,NaN,NaN,"Co, Ni",NaN,high
+ZIF-8,773.15,NaN,21600.0,CO,DMF,Zn,2-MIM,NaN,NaN,"Co, Ni",91.0,high
+ZIF-8,973.15,NaN,36000.0,"CO, ethanol",ethanol,Zn,2-MIM,NaN,NaN,"Ag, Co, Ni",10.0,low
+ZIF-8,1173.15,2.0265,2.0,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,NaN,NaN,10800.0,"CO, ethanol",ethanol,Zn,2-MIM,NaN,NaN,"Ag, Co, Ni",18.6,high
+ZIF-8,NaN,NaN,1.1,NaN,NaN,Zn,2-MIM,560.0,NaN,NaN,NaN,high
+ZIF-8,NaN,NaN,8.0,CO,water,Zn,2-MIM,NaN,NaN,"Co, Ni, Pd, Ru",10.0,high
+ZIF-8,NaN,NaN,7200.0,CO,water,Zn,2-MIM,NaN,NaN,Co,NaN,high
+ZIF-8,NaN,NaN,NaN,CO,NaN,Zn,2-MIM,NaN,NaN,Co,NaN,high
+ZIF-9,NaN,NaN,7200.0,"CH4, CO, CO2, formate",NaN,Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,low
+ZIF-9,NaN,NaN,3600.0,"CH4, CO, CO2, formate",NaN,Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,moderate
+ZIF-9,NaN,NaN,NaN,"CH4, CO, CO2, formate",NaN,Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,moderate
+ZIF-9,264.15,NaN,10800.0,"CH4, CO, CO2, formate",NaN,Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,moderate
+ZIF-9,274.15,NaN,21600.0,"CH4, CO, CO2",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Ru",NaN,moderate
+ZIF-9,275.15,NaN,NaN,"CH4, CO, CO2, formate",NaN,Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,moderate
+ZIF-9,275.15,NaN,1800.0,"CH4, CO, CO2, formate",NaN,Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,high
+ZIF-9,275.15,NaN,9000.0,"CO, ethylene",NaN,Zn,2-MIM,NaN,NaN,"Co, Ru",45.0,moderate
+ZIF-9,277.15,NaN,1800.0,"CH4, CO, CO2",NaN,Zn,2-MIM,NaN,NaN,"Co, Ni, Ru",NaN,moderate
+ZIF-9,693.15,NaN,7200.0,"CH4, CO, CO2, formate",NaN,Zn,2-MIM,3000.0,NaN,"Ag, Co, Ni, Pd, Pt, Ru",NaN,moderate
+ZIF-9,NaN,NaN,NaN,CO,NaN,Zn,2-MIM,NaN,NaN,Co,NaN,moderate
+ZIF-90,NaN,NaN,1800.0,"CO, CO2",NaN,Zn,2-MIM,NaN,NaN,Co,NaN,high
+ZSM-5,NaN,NaN,NaN,NaN,NaN,SI/AL,ALUMINOSILICATE,NaN,NaN,NaN,NaN,high
+BC-1,NaN,NaN,NaN,CO,H2O,Co,BTC,NaN,NaN,Co,NaN,high
+MIL-101,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MIL-101,NaN,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,Co,NaN,high
+MIL-125,NaN,NaN,NaN,"CH4, CO, CO2, formate",NaN,Cr,BDC,3000.0,NaN,"Ag, Co, Ni, Pd, Pt",NaN,high
+MIL-125,NaN,NaN,NaN,CO,NaN,Cr,BDC,NaN,NaN,"Co, Ni",NaN,high
+MIL-125,NaN,NaN,NaN,"CH4, CO, CO2",DMF,Cr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-1,273.39,NaN,3.762,NaN,water,NaN,NaN,460.4,0.27,NaN,97.4,moderate
+MOF-11,NaN,NaN,7200.0,"CO, CO2",DMF,NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-177,NaN,NaN,21600.0,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-2,NaN,NaN,NaN,"CO, formate","DMF, acetonitrile",NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,high
+MOF-2,273.27,NaN,3.762,NaN,NaN,NaN,NaN,460.4,0.27,NaN,NaN,high
+MOF-253,NaN,NaN,NaN,"CO, formate",NaN,NaN,NaN,NaN,NaN,"Co, Ir, Pt, Ru",NaN,moderate
+MOF-3,273.42,NaN,3.762,NaN,NaN,NaN,NaN,460.4,0.27,NaN,NaN,moderate
+MOF-74,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-74,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+MOF-808,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BTC,NaN,NaN,"Co, Ni, Pt",NaN,high
+MOF-808,273.24,NaN,19.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+MOF-808,273.93,NaN,3600.0,"CH4, CO, formate, methanol","DMF, DMSO, methanol, water",Zr,BTC,NaN,NaN,"Ag, Co, Ir",NaN,high
+NKU-101,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,"Co, Ni",NaN,high
+NNU-31,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NNU-55,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+NPC-1000,NaN,NaN,NaN,CO,H2O,NaN,NaN,NaN,NaN,Co,NaN,high
+PCN-136,NaN,NaN,NaN,"CO, formate","DMF, water",NaN,NaN,NaN,NaN,Co,NaN,high
+PCN-22,NaN,NaN,NaN,"CO, formate",water,NaN,NaN,NaN,NaN,"Co, Ni, Pt, Ru",NaN,high
+PCN-250,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",NaN,NaN,NaN,NaN,"Co, Ni, Pt",NaN,high
+UIO-66,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-66,271.55,NaN,43200.0,"CO, methanol","methanol, water",Zr,BDC,NaN,NaN,"Co, Ru",NaN,high
+UIO-67,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-67,NaN,NaN,NaN,"CH4, CO, CO2","DMF, H2O",Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,high
+UIO-68,NaN,NaN,NaN,"CH4, CO, CO2",DMF,Zr,BDC,NaN,NaN,"Co, Ni, Pd, Pt, Ru",NaN,moderate
+ZIF-67,NaN,NaN,21600.0,"CO, CO2",DMF,Co,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,NaN,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+ZIF-8,NaN,NaN,NaN,"CO, CO2","DMF, H2O",Zn,2-MIM,NaN,NaN,"Co, Ni, Pt",NaN,high
+Ag@Co-ZIF-9,NaN,NaN,NaN,CO (56800),NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+MIL-101(Cr)-Ag,NaN,NaN,NaN,CO (808)CH4 (427.5),NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+Pt@NH2â€“UiO-68,NaN,NaN,NaN,CO (66.7),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+Au@NENU-10,NaN,NaN,NaN,CO (12.8),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+CuSAs/UiO-66-NH,NaN,NaN,NaN,CH3OH (5.3)C2H5OH (4.2),NaN,NaN,NaN,NaN,NaN,NaN,NaN,low
+Ni3HITP2/rGO,NaN,NaN,NaN,CO(21925),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+Zn-MOF/ZIF-67 nanosheets,NaN,NaN,NaN,"CO(114,5)",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+CdS@Co(BDC)-20,NaN,NaN,NaN,CO(21925),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+Co-MOL@GO,NaN,NaN,NaN,"CO(18016,7)",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+TiO2-in-MIL-101-Crâ€“NO2,NaN,NaN,NaN,CO(12800),NaN,NaN,NaN,NaN,NaN,NaN,NaN,low
+CdS/ZIF-8 ,NaN,NaN,NaN,"CO(803,2)",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+CdS/UiO-bpy/Co ,NaN,NaN,NaN,CO(235),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+TPVT-MOFs@g-C3N4,NaN,NaN,NaN,"CO(56,4)",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+BIF-20@g-C3N4 ,NaN,NaN,NaN,"CO(15,5)",NaN,NaN,NaN,NaN,NaN,NaN,NaN,low
+CsPbBr3QDs/UiO-66-NH2 ,NaN,NaN,NaN,"CO(8,21)CH4(12,9)",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+MAPbI3@PCN-221(Fe0.2) ,NaN,NaN,NaN,"CO(6,6)CH4(12,9)",NaN,NaN,NaN,NaN,NaN,NaN,NaN,low
+Au/UiO-66-NH2/GR,NaN,NaN,NaN,HCOOH(505),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+UiO-66-NH2/2.0GR ,NaN,NaN,NaN,"HCOOH(418,7)",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+Au/PPF-3_1 ,NaN,NaN,NaN,"HCOOH(42,7)",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+d-UiO-66/MoS2,NaN,NaN,NaN,HCOOH(39),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+Zn-Bim-His-1@GQD ,NaN,NaN,NaN,"CH4(20,9)",NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+CsPbBr3@ZIF-67 ,NaN,NaN,NaN,CO (1.67) CH4 (10.2),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+CPO-27-Mg/TiO2 ,NaN,NaN,NaN,CO (4.09) CH4 (2.35) ,NaN,NaN,NaN,NaN,NaN,NaN,NaN,low
+Cu2O@MOF(Zn)-1 ,NaN,NaN,NaN,CH4 (1.9) ,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+ZIF-67@a-TiO2 MOF ,NaN,NaN,NaN,CO (10.95),NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+Co-MOF/Cu2O,NaN,NaN,NaN,CO (3.83) ,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+NH2-UiO-66/SiC ,NaN,NaN,NaN,CO (7.30),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+TiO2/C@ZnCo-ZIF-L ,NaN,NaN,NaN,CO (28.6),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+CsPbBr3QDs@2D Cu-TCPP ,NaN,NaN,NaN,CO (287.08)CH4 (3.25) ,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+g-C3N4-RGONH2-MIL-125(Ti) ,NaN,NaN,NaN,CO (95.9)CH4 (3.48),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+UiO-66-NH2/CNTs ,NaN,NaN,NaN,HCOOH (4.55) d) ,NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+Ru@Cu-HHTP ,NaN,NaN,NaN,CO (130000) ,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+ReRu-66 ,NaN,NaN,NaN,CO (83800),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+CoOx/MIL-101,NaN,NaN,NaN,CO (28700),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+ZIF-67@PPy ,NaN,NaN,NaN,CO (14900),NaN,NaN,NaN,NaN,NaN,NaN,NaN,moderate
+Ir1/A-aUiO,NaN,NaN,NaN,HCOOH (510) ,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+Rh-Ru@MIL-101-NH2,NaN,NaN,NaN,HCOOH (26.4) ,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+Zr-DMBD Co ,NaN,NaN,NaN,CO (97941),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+UiO-67-Mn(bpy)(CO)3Br ,NaN,NaN,NaN,HCOOâ» (50),NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+NNU-55-Ni,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+NNU-31-Zn,NaN,NaN,NaN,HCOOH,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+[BMI]2{Mn[Mn(H2O)2-TCPP](H2O)2}cc,NaN,NaN,NaN,CH4,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+MOF/NPs/SAs/NCs-IrNPs/A-aUiO,NaN,NaN,NaN,HCOOH,NaN,NaN,NaN,NaN,NaN,NaN,NaN,low
+Irx/A-aUiO,NaN,NaN,NaN,HCOOH,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+Au@Pd@MOF-74,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+Pt/Au@Pd@MOF-74,NaN,NaN,NaN,CH4,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+Au-NC@UiO-68-NHC,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+Zr-MBA-Ru/Re-MOF,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+Ni3@Ru-UiO-67,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+mPT-Cu/Re-MOF/SC,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+TiO2/C@ZnCo-ZIF-L,NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+g-C3N4-RGO-NH2-MIL-125(Ti),NaN,NaN,NaN,CO,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+TiO2@CoNi-MOF NTs,NaN,NaN,NaN,CH4,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high
+Ir1/A-aUiO,NaN,NaN,NaN,HCOOH,NaN,NaN,NaN,NaN,NaN,NaN,NaN,high

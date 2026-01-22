@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOF Performance Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo MOF">
+        <h1>MOF Performance Predictor</h1>
+        <p>Interface intelligente de prédiction basée sur l’IA</p>
+    </div>
+
+    <!-- CARD INPUT -->
+    <div class="card">
+        <h2>🧪 Paramètres du MOF</h2>
+
+        <div class="form-grid">
+            <div class="input-group">
+                <label>Modèle</label>
+                <select id="model">
+                    <option value="ann">ANN</option>
+                    <option value="xgb">XGBoost</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>MOF Name</label>
+                <input id="mof_name" placeholder="ex: MIL-101(Cr)">
+            </div>
+
+            <div class="input-group">
+                <label>Product</label>
+                <input id="product">
+            </div>
+
+            <div class="input-group">
+                <label>Solvent</label>
+                <input id="solvent">
+            </div>
+
+            <div class="input-group">
+                <label>Metal</label>
+                <input id="metal">
+            </div>
+
+            <div class="input-group">
+                <label>Ligand</label>
+                <input id="ligand">
+            </div>
+
+            <div class="input-group">
+                <label>Co-catalyst</label>
+                <input id="co_catalyst">
+            </div>
+
+            <div class="input-group">
+                <label>Température (K)</label>
+                <input id="temperature" type="number">
+            </div>
+
+            <div class="input-group">
+                <label>Pression (bar)</label>
+                <input id="pressure" type="number">
+            </div>
+
+            <div class="input-group">
+                <label>Temps (s)</label>
+                <input id="time" type="number">
+            </div>
+
+            <div class="input-group">
+                <label>Surface Area</label>
+                <input id="surface" type="number">
+            </div>
+
+            <div class="input-group">
+                <label>Pore Volume</label>
+                <input id="pore" type="number">
+            </div>
+
+            <div class="input-group">
+                <label>Fe Number</label>
+                <input id="fe" type="number">
+            </div>
+        </div>
+
+        <button class="btn-primary" onclick="predict()">🔮 Lancer la prédiction</button>
+    </div>
+
+    <!-- RESULTS -->
+    <div id="result" class="result-card"></div>
+
+</div>
+
+<!-- JS : inchangé -->
+<script>
+function predict() {
+    const data = {
+        model: document.getElementById("model").value,
+        mof_name: document.getElementById("mof_name").value,
+        product: document.getElementById("product").value,
+        solvent: document.getElementById("solvent").value,
+        metal: document.getElementById("metal").value,
+        ligand: document.getElementById("ligand").value,
+        co_catalyst: document.getElementById("co_catalyst").value,
+        temperature_K: Number(document.getElementById("temperature").value),
+        pressure_bar: Number(document.getElementById("pressure").value),
+        time_s: Number(document.getElementById("time").value),
+        surface_area: Number(document.getElementById("surface").value),
+        pore_volume: Number(document.getElementById("pore").value),
+        fe_num: Number(document.getElementById("fe").value)
+    };
+
+    fetch("/predict", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify(data)
+    })
+    .then(res => res.json())
+    .then(data => {
+        if (data.error) {
+            document.getElementById("result").innerHTML =
+                `<div class="alert error">${data.error}</div>`;
+            return;
+        }
+
+        document.getElementById("result").innerHTML = `
+            <h3>📊 Résultat de la prédiction</h3>
+            <div class="prediction-box">
+                <strong>Classe prédite :</strong> ${data.prediction}
+            </div>
+            <div class="prob-grid">
+                <div>Low<br><span>${data.probabilities.Low.toFixed(3)}</span></div>
+                <div>Moderate<br><span>${data.probabilities.Moderate.toFixed(3)}</span></div>
+                <div>High<br><span>${data.probabilities.High.toFixed(3)}</span></div>
+            </div>
+        `;
+    })
+    .catch(() => {
+        document.getElementById("result").innerHTML =
+            `<div class="alert error">Erreur serveur</div>`;
+    });
+}
+</script>
+
+</body>
+</html>
